@@ -29,6 +29,7 @@ Open the app in Chrome on Android and choose Install app or Add to Home screen. 
 Workout logs and unfinished sessions are stored in browser localStorage (sfLogs and sfDraft). No account, server-side workout database or cross-device sync. Export backups regularly, especially before clearing browser data or changing devices. The public repository contains application code, not local workout logs. External photo requests go to third-party services.
 
 ## Design
+Typography: Lato (400, 700, 900), loaded from Google Fonts with a system sans-serif fallback when unavailable.
 Dark Coffee #251605, Vanilla Custard #F2F3AE, Deep Sky Blue #30C5FF, Celadon #89CE94 and Pale Slate #B8B3BE. Yellow identifies A, blue identifies B, green indicates completed sets, dark coffee identifies rest timer; Celadon is used for the header and bottom navigation.
 
 ## Technical structure
