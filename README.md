@@ -12,10 +12,10 @@ Two full-body sessions per week, approximately 60 minutes each. Workout A (yello
 - Suggested sets and reps, previous performance, weight/repetition entry, band and bodyweight logging.
 - Add/remove sets, log or undo individual sets, skip exercises and select machine alternatives.
 - Automatic 75-second rest timer with pause, resume, skip and +15 seconds.
-- Optional movement quality, comfort and technique notes.
+- Optional difficulty rating (1–5) and free-text notes. Historical quality/comfort data is retained but not displayed as difficulty.
 - Exercise library with setup and technique instructions, machine alternatives and on-demand photo references.
 - Workout completion summary, session history, historical set editing and deletion.
-- Exercise progress bars showing weight or repetitions and movement quality.
+- Exercise progress bars showing weight or repetitions and difficulty ratings.
 - JSON backup export and restore.
 - Installable progressive web app (PWA) with offline app shell.
 
@@ -29,7 +29,7 @@ Open the app in Chrome on Android and choose Install app or Add to Home screen. 
 Workout logs and unfinished sessions are stored in browser localStorage (sfLogs and sfDraft). No account, server-side workout database or cross-device sync. Export backups regularly, especially before clearing browser data or changing devices. The public repository contains application code, not local workout logs. External photo requests go to third-party services.
 
 ## Design
-Dark Coffee #251605, Vanilla Custard #F2F3AE, Deep Sky Blue #30C5FF, Celadon #89CE94 and Pale Slate #B8B3BE. Yellow identifies A, blue identifies B, green indicates completed sets, dark coffee identifies rest timer.
+Dark Coffee #251605, Vanilla Custard #F2F3AE, Deep Sky Blue #30C5FF, Celadon #89CE94 and Pale Slate #B8B3BE. Yellow identifies A, blue identifies B, green indicates completed sets, dark coffee identifies rest timer; Celadon is used for the header and bottom navigation.
 
 ## Technical structure
 - index.html: interface, workout definitions and application logic.
